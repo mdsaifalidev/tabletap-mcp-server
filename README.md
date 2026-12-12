@@ -21,6 +21,7 @@ Schema-per-tenant MCP server for restaurant table bookings built with TypeScript
    npm test
    npm run demo
    ```
+4. Connect with MCP Inspector (`npx @modelcontextprotocol/inspector`) or any MCP client (`mcpServers` config) using Streamable HTTP at `http://localhost:3000/mcp` with header `Authorization: Bearer tt_bistro_aurora_dev_token`.
 
 ## How tenants are stored
 
