@@ -42,3 +42,4 @@ Each restaurant gets its own PostgreSQL schema (`tenant_<slug>`, such as `tenant
 
 - MCP tools on `POST /mcp`: `list_bookings(date, include_cancelled?)`, `create_booking(table_id, guest_name, party_size, starts_at)`, `cancel_booking(booking_id)`.
 - Admin endpoints (`X-Admin-Key` header): `GET /admin/restaurants`, `POST /admin/restaurants` (zero-restart onboarding), `POST /admin/restaurants/:slug/deactivate`, `DELETE /admin/restaurants/:slug/purge`.
+- Architecture diagram: [docs/architecture.svg](./docs/architecture.svg)
